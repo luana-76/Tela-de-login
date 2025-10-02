@@ -2,7 +2,7 @@
 
 Este é um exemplo de uma tela de login simples, com campos para e-mail e senha, estilizada com HTML e CSS. Ideal para projetos iniciais de autenticação!
 
-![Tela de Login](https://via.placeholder.com/600x300.png?text=Exemplo+de+Tela+de+Login)
+![Tela de Login](./imagemReadme/readmeImg.png)
 
 ## ✨ Funcionalidades
 
