@@ -16,7 +16,7 @@ Este é um exemplo de uma tela de login simples, com campos para e-mail e senha,
 Quer aprender mais sobre desenvolvimento web e interfaces como essa?  
 Acesse o canal do **Matheus Eloim** no YouTube:
 
-👉 [Canal Matheus Eloim no YouTube]([https://www.youtube.com/@matheuseloim](https://www.youtube.com/@professormatheuseloim))
+👉 [Canal Matheus Eloim no YouTube]([https://www.youtube.com/@matheuseloim](https://www.youtube.com/@professormatheuseloim)
 
 ---
 
